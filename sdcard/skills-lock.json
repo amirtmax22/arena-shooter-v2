@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "skills": {
+    "threejs-game-development": {
+      "source": "registry:kayforkind/threejs-game-development",
+      "commit_sha": "de0be71f5dfb167096f4b41f27638432232703c3",
+      "digest": "sha256:1522810de0efc73656c0909656a81c907f2d8471d94da2656449fe69921e14b6",
+      "agents": [],
+      "mode": {}
+    }
+  }
+}

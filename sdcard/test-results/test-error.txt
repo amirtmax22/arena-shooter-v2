@@ -1,0 +1,7 @@
+page.waitForSelector: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('#lobby') to be visible[22m
+[2m    23 × locator resolved to hidden <div id="lobby">…</div>[22m
+
+    at waitVisible (/tmp/arena-e2e/e2e.mjs:28:53)
+    at /tmp/arena-e2e/e2e.mjs:37:9

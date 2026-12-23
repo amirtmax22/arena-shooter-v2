@@ -1,0 +1,7 @@
+[console.warning] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio
+[console.error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[console.warning] [.WebGL-0x440038b200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[console.warning] WebGL: CONTEXT_LOST_WEBGL: loseContext: context lost
+[console.warning] [.WebGL-0x44034a5800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[console.warning] WebGL: CONTEXT_LOST_WEBGL: loseContext: context lost
+[console.error] Failed to load resource: the server responded with a status of 404 (Not Found)

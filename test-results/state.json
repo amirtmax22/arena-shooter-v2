@@ -1,0 +1,12 @@
+{"tag":"tps-readback","calls":47,"center":[0,0,0],"bottom":[0,0,0]}
+{"tag":"ak-readback","calls":47,"center":[0,0,0],"bottom":[0,0,0]}
+{"tag":"ak-ads","cur":0,"adsInput":0,"meAds":0.8505999999999967,"e":0.9397082435679975,"fov":"53.1","fpVis":true,"selfVis":false,"dead":0}
+{"tag":"dlq-scope","cur":2,"adsInput":0,"meAds":1,"e":1,"fov":"12.0","fpVis":false,"selfVis":false,"dead":0}
+{"tag":"dlq-fired","alive":true}
+{"tag":"ak-ads-after-switch","cur":0,"adsInput":1,"meAds":1,"e":1,"fov":"52.0","fpVis":true,"selfVis":false,"dead":0}
+{"tag":"tps-readback","calls":47,"center":[0,0,0],"bottom":[0,0,0]}
+{"tag":"ak-readback","calls":47,"center":[0,0,0],"bottom":[0,0,0]}
+{"tag":"ak-ads","cur":0,"adsInput":0,"meAds":0.6994000000000032,"e":0.783243568432004,"fov":"55.9","fpVis":true,"selfVis":true,"dead":0}
+{"tag":"dlq-scope","cur":2,"adsInput":0,"meAds":0.8496999999999935,"e":0.9390203110539951,"fov":"15.5","fpVis":false,"selfVis":false,"dead":0}
+{"tag":"dlq-fired","alive":true}
+{"tag":"ak-ads-after-switch","cur":0,"adsInput":1,"meAds":1,"e":1,"fov":"52.0","fpVis":true,"selfVis":false,"dead":0}

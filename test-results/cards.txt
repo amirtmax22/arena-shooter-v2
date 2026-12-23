@@ -1,0 +1,11 @@
+Assault
+AK-47
+---
+SMG
+MAC-10
+---
+Sniper
+DL Q33
+---
+Melee
+Karambit

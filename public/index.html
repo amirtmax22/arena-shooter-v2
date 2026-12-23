@@ -1,0 +1,82 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0d1117"><title>Arena Shooter</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffb020' d='M12 2l1.8 4.6L18.5 5l-1.6 4.7L21.5 12l-4.6 2.3L18.5 19l-4.7-1.6L12 22l-1.8-4.6L5.5 19l1.6-4.7L2.5 12l4.6-2.3L5.5 5l4.7 1.6z'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css?v=3"></head><body>
+<div id="hud">
+  <div id="topbar">
+    <div id="li">
+      <div id="hpseg"><div id="hp"><div id="hpf"></div></div><span id="hpt">100</span></div>
+      <div id="kills"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l1.8 4.6L18.5 5l-1.6 4.7L21.5 12l-4.6 2.3L18.5 19l-4.7-1.6L12 22l-1.8-4.6L5.5 19l1.6-4.7L2.5 12l4.6-2.3L5.5 5l4.7 1.6z" fill="currentColor"/></svg></span>KILLS <b>0</b></div>
+    </div>
+    <div id="ri">
+      <div id="ammo"><b id="am">30</b><div id="amwrap"><span id="wn">AK-47</span><span id="amtag">AMMO</span></div></div>
+      <div id="sc"></div>
+      <div id="conn"><i></i><span>CONNECTING</span></div>
+    </div>
+  </div>
+  <div id="feed"></div>
+  <div id="cross"><i></i><i></i><i></i><i></i></div>
+  <div id="scope">
+    <svg class="scre" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="92" class="s1"/>
+      <circle cx="100" cy="100" r="86" class="s1"/>
+      <g class="s2">
+        <line x1="100" y1="12" x2="100" y2="48"/>
+        <line x1="100" y1="152" x2="100" y2="188"/>
+        <line x1="12" y1="100" x2="48" y2="100"/>
+        <line x1="152" y1="100" x2="188" y2="100"/>
+        <line x1="100" y1="54" x2="100" y2="74"/>
+        <line x1="100" y1="126" x2="100" y2="146"/>
+        <line x1="54" y1="100" x2="74" y2="100"/>
+        <line x1="126" y1="100" x2="146" y2="100"/>
+      </g>
+      <g class="s3">
+        <circle cx="100" cy="100" r="1.7"/>
+        <circle cx="100" cy="80" r="1.1"/><circle cx="100" cy="120" r="1.1"/>
+        <circle cx="80" cy="100" r="1.1"/><circle cx="120" cy="100" r="1.1"/>
+        <circle cx="100" cy="58" r="1.1"/><circle cx="100" cy="142" r="1.1"/>
+        <circle cx="58" cy="100" r="1.1"/><circle cx="142" cy="100" r="1.1"/>
+      </g>
+    </svg>
+  </div>
+  <div id="hm"></div>
+  <div id="dmg"></div>
+  <div id="low"></div>
+  <div id="death">RESPAWNING</div>
+</div>
+<div id="ctl">
+  <div id="lz"></div><div id="rz"></div>
+  <div id="stick"><div id="knob"></div></div>
+  <div id="wbs"><div class="wb"></div><div class="wb"></div><div class="wb"></div></div>
+  <div class="b" id="bf"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="2.5"/><path d="M12 5.6v2.3M12 16.1v2.3M5.6 12h2.3M16.1 12h2.3"/><path d="M8.4 8.4 6.7 6.7M15.6 8.4l1.7-1.7M8.4 15.6l-1.7 1.7M15.6 15.6l1.7 1.7" opacity=".45"/></svg></div>
+  <div class="b" id="ba"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round"><circle cx="11.4" cy="11.4" r="6.4"/><path d="M16.2 16.2 21 21"/><path d="M11.4 7.5v2M11.4 13.3v2M7.5 11.4h2M13.3 11.4h2" opacity=".8"/></svg></div>
+  <div class="b" id="bj"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V8.6M7.8 12.2L12 8l4.2 4.2"/><path d="M4 20h16" opacity=".55"/><path d="M9.5 5.4 12 2.9l2.5 2.5" opacity=".45"/></svg></div>
+  <div class="b" id="bs"><svg viewBox="0 0 24 24"><path d="M13.3 2.6 4.8 13.5h5.5L9.7 21.4l8.5-10.9h-5.5z" fill="#fff"/></svg></div>
+  <div class="b" id="br"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 12a8.4 8.4 0 1 1-2.5-5.9"/><path d="M20.6 3.6v4h-4"/><path d="M14.7 12.4l2 2 2-2" opacity=".85"/></svg></div>
+  <div class="b" id="mute"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 9c1.5 1.5 1.5 4.5 0 6M18.5 6.5c3 3 3 8 0 11" opacity=".75"/></svg></div>
+</div>
+<div id="lobby">
+  <div id="lt"><b>LOADOUT</b><span id="rm"></span></div>
+  <div id="lcards"></div>
+  <div id="lstat"></div>
+  <div id="lpl"></div>
+  <div id="lmsg"></div>
+  <button id="ready">READY</button>
+</div>
+<div id="menu">
+  <div class="menu-bg"><i></i><i></i><i></i></div>
+  <div class="menu-card">
+    <h1>ARENA <em>SHOOTER</em></h1>
+    <p class="tag">MOBILE MULTIPLAYER FPS</p>
+    <div class="field"><label for="name">OPERATIVE NAME</label>
+      <div class="nrow"><input id="name" maxlength="12" placeholder="Enter callsign">
+        <button id="rand" title="Random name" aria-label="Random name"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="9" cy="9" r="1.25" fill="#fff"/><circle cx="15" cy="15" r="1.25" fill="#fff"/><circle cx="15" cy="9" r="1.25" fill="#fff" opacity=".55"/><circle cx="9" cy="15" r="1.25" fill="#fff" opacity=".55"/></svg></button></div>
+    </div>
+    <div class="field"><label for="room">ROOM CODE</label>
+      <input id="room" maxlength="16" placeholder="main">
+    </div>
+    <button id="play">ENTER LOBBY</button>
+    <p id="msg"></p>
+  </div>
+</div>
+<div id="rot">Rotate your device to landscape</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/weapons.js?v=3"></script><script src="js/world.js?v=3"></script><script src="js/audio.js?v=3"></script><script src="js/controls.js?v=3"></script><script src="js/network.js?v=3"></script><script src="js/game.js?v=3"></script>
+</body></html>
